@@ -1,0 +1,11 @@
+{
+ "app": "MerkWerk",
+ "package": "de.hitzler.merkwerk",
+ "version": "1.1",
+ "versionCode": 1001,
+ "url": "https://raw.githubusercontent.com/catcar727/MerkWerk/main/apk/merkwerk-1.1-release.apk",
+ "size": 235776,
+ "sha256": "f08f37d9282534139cf5be2aae501f5785a79ebed36f32f4f3b8a2ccc3f7d71a",
+ "date": "2026-12-22",
+ "notes": "QR-Code scannen: Handy und PC verbinden, ohne den Code abzutippen. Dafür MerkWerk 1.4 am PC nutzen."
+}
