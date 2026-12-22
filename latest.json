@@ -1,11 +1,11 @@
 {
  "app": "MerkWerk",
  "package": "de.hitzler.merkwerk",
- "version": "1.3",
- "versionCode": 1003,
- "url": "https://raw.githubusercontent.com/catcar727/MerkWerk/main/apk/merkwerk-1.3-release.apk",
- "size": 239872,
- "sha256": "1fd8dfc4185864bf077c0d0362a1b5d5d1d89e3bb50a1505d661a09a5427c1ff",
+ "version": "1.4",
+ "versionCode": 1004,
+ "url": "https://raw.githubusercontent.com/catcar727/MerkWerk/main/apk/merkwerk-1.4-release.apk",
+ "size": 243968,
+ "sha256": "ce10aab9b910f532433c60b08ea5e4e73d3ad1caaccbdaea011f4dbbf3fde6e4",
  "date": "2026-12-22",
- "notes": "Eigene Kategorien mit Farbe und Stichwörtern.\nMerkWerk lernt mit und sortiert ähnliche Aufgaben selbst ein.\nAm PC gehört Version 1.5 dazu."
+ "notes": "„Alle“ vor den Kategorien zeigt wieder die ganze Liste.\nStichwörter einer Kategorie lassen sich automatisch füllen."
 }
