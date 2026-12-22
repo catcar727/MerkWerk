@@ -1,11 +1,11 @@
 {
  "app": "MerkWerk",
  "package": "de.hitzler.merkwerk",
- "version": "1.1",
- "versionCode": 1001,
- "url": "https://raw.githubusercontent.com/catcar727/MerkWerk/main/apk/merkwerk-1.1-release.apk",
+ "version": "1.2",
+ "versionCode": 1002,
+ "url": "https://raw.githubusercontent.com/catcar727/MerkWerk/main/apk/merkwerk-1.2-release.apk",
  "size": 235776,
- "sha256": "f08f37d9282534139cf5be2aae501f5785a79ebed36f32f4f3b8a2ccc3f7d71a",
+ "sha256": "9a37548e93bc523a89b626e0aec1bf0befa0ba4a32c5799b7557c371c6b9be4e",
  "date": "2026-12-22",
- "notes": "QR-Code scannen: Handy und PC verbinden, ohne den Code abzutippen. Dafür MerkWerk 1.4 am PC nutzen."
+ "notes": "Abgleich repariert: Der QR-Code vom PC lässt sich jetzt immer scannen, auch wenn das Handy schon einen eigenen Code hat."
 }
