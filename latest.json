@@ -1,11 +1,11 @@
 {
  "app": "MerkWerk",
  "package": "de.hitzler.merkwerk",
- "version": "1.4",
- "versionCode": 1004,
- "url": "https://raw.githubusercontent.com/catcar727/MerkWerk/main/apk/merkwerk-1.4-release.apk",
+ "version": "1.5",
+ "versionCode": 1005,
+ "url": "https://raw.githubusercontent.com/catcar727/MerkWerk/main/apk/merkwerk-1.5-release.apk",
  "size": 243968,
- "sha256": "ce10aab9b910f532433c60b08ea5e4e73d3ad1caaccbdaea011f4dbbf3fde6e4",
+ "sha256": "20268d61e5b231d0d3a0bbc241972b459d96d2fcadbf50c838499372b85afedb",
  "date": "2026-12-22",
- "notes": "„Alle“ vor den Kategorien zeigt wieder die ganze Liste.\nStichwörter einer Kategorie lassen sich automatisch füllen."
+ "notes": "Alle Kategorien lassen sich ändern, auch KI, Apps und Sonst: Name, Farbe und Stichwörter."
 }
