@@ -1,11 +1,11 @@
 {
  "app": "MerkWerk",
  "package": "de.hitzler.merkwerk",
- "version": "1.5",
- "versionCode": 1005,
- "url": "https://raw.githubusercontent.com/catcar727/MerkWerk/main/apk/merkwerk-1.5-release.apk",
- "size": 243968,
- "sha256": "20268d61e5b231d0d3a0bbc241972b459d96d2fcadbf50c838499372b85afedb",
- "date": "2026-12-22",
- "notes": "Alle Kategorien lassen sich ändern, auch KI, Apps und Sonst: Name, Farbe und Stichwörter."
+ "version": "1.7",
+ "versionCode": 1007,
+ "url": "https://raw.githubusercontent.com/catcar727/MerkWerk/main/apk/merkwerk-1.7-release.apk",
+ "size": 256232,
+ "sha256": "b09ed8111f104c6d964c1723fa07ad91882523abdb5bc3c077a227e90f4766a4",
+ "date": "2026-12-28",
+ "notes": "Erledigte Aufgaben bleiben erledigt, auch mit Wiederholung. Das Plus öffnet ein Fenster mit Kalender, Timer, Vorwarnung und Nachhaken.\n\nVon 1.5 oder älter bitte von Hand wechseln, weil die App einen neuen Schlüssel hat: Sicherung speichern, MerkWerk deinstallieren, 1.7 installieren."
 }
