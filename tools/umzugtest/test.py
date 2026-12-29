@@ -103,6 +103,6 @@ else:
     install('play'); pruefe('play', False)
 r = sh(f'dumpsys package {A}').split('requested permissions:')[1].split('User 0')[0]
 ok('play: keine Update-Berechtigungen', not re.search('REQUEST_INSTALL|UPDATE_PACKAGES|SYSTEM_ALERT', r))
-abst = [l for l in sh('logcat -d').splitlines() if 'FATAL EXCEPTION' in l or (A in l and 'AndroidRuntime' in l)]
+abst = [l for l in sh('logcat -d').splitlines() if A in l and re.search('AndroidRuntime|ANR in|Fatal signal', l)]  # nur diese App, Google-Dienste im Emulator stürzen manchmal selbst ab
 ok('keine Abstürze', not abst); print('\n'.join(abst[:20]))
 print('ERGEBNIS', 'alles in Ordnung' if not fehler else f'{len(fehler)} Fehler: ' + '; '.join(fehler)); sys.exit(bool(fehler))
