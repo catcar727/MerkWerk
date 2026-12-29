@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover"><title>MerkWerk</title><link rel="stylesheet" href="app.css"><script>if(location.hash==="#quick")document.documentElement.className="isq"</script></head><body>
+<div id="splash"><svg viewBox="0 0 120 120" aria-hidden="true"><path pathLength="100" d="M34 24h38l22 22v44a8 8 0 0 1-8 8H34a8 8 0 0 1-8-8V32a8 8 0 0 1 8-8z"/><path class="k" pathLength="100" d="M44 66l12 12 22-26"/><circle cx="94" cy="28" r="5"/></svg><div>MerkWerk<sup class="vlabel"></sup></div></div>
+<header><div class="brand">MerkWerk<sup class="vlabel"></sup></div><button class="ring-btn" id="syncBtn" data-a="sync" aria-label="Abgleich"></button></header>
+<main>
+<section id="v-list" class="view active"><div class="hero"><svg id="merki" viewBox="0 0 120 120" data-a="poke" role="button" aria-label="Merki, Tipp anzeigen"><g class="body"><path d="M34 24h38l22 22v44a8 8 0 0 1-8 8H34a8 8 0 0 1-8-8V32a8 8 0 0 1 8-8z"/><path class="fold" d="M72 24v14a8 8 0 0 0 8 8h14"/><circle class="dot" cx="98" cy="26" r="5"/><ellipse class="eye" cx="48" cy="60" rx="3.6" ry="4.6"/><ellipse class="eye" cx="72" cy="60" rx="3.6" ry="4.6"/><path class="happy" d="M43 62q5-7 10 0M67 62q5-7 10 0"/><path class="lid" d="M43 61h10M67 61h10"/><path class="mouth" d="M51 76q9 6 18 0"/><circle class="oh" cx="60" cy="78" r="3.4"/><text class="zz" x="100" y="16">z</text></g></svg><div><div class="say-t" id="sayT"></div><div class="say-s" id="sayS"></div></div></div>
+<div id="qhome"></div><div id="list"></div></section>
+<section id="v-cal" class="view"><div id="cal"></div></section>
+<section id="v-timer" class="view"><div class="page-t">Timer</div><div id="timer"></div></section>
+<section id="v-set" class="view"><div class="page-t">Einstellungen</div><div id="settings"></div></section>
+</main>
+<div id="qp" data-a="qclose"><div class="qin" data-a="none"><div class="brand"><span>MerkWerk<sup class="vlabel"></sup></span><button class="ring-btn small" data-a="qclose" aria-label="Schließen"><svg viewBox="0 0 24 24"><path d="M7 7l10 10M17 7L7 17"/></svg></button></div><div id="qslot"></div></div></div>
+<div id="bar" role="status" hidden></div>
+<div id="sheet" class="sheet" data-a="close" hidden><div class="sheet-in" data-a="none"><div class="sheet-h"><b id="sheetT"></b><button class="ring-btn small" data-a="close" aria-label="Schließen"><svg viewBox="0 0 24 24"><path d="M7 7l10 10M17 7L7 17"/></svg></button></div><div id="sheetB"></div></div></div>
+<div id="news" class="overlay" hidden><div class="news-in"><div class="news-top"><span class="muted" id="newsK"></span><button class="ring-btn small" data-a="newsend" aria-label="Schließen"><svg viewBox="0 0 24 24"><path d="M7 7l10 10M17 7L7 17"/></svg></button></div><div class="news-track" id="newsT"></div><div class="news-bottom"><div class="news-dots" id="newsD"></div><button class="btn solid" data-a="newsnext" id="newsN">Weiter</button></div></div></div>
+<div id="toast" role="status"></div>
+<nav><button data-a="view" data-v="list">Liste</button><button data-a="view" data-v="cal">Kalender</button><button data-a="view" data-v="timer">Timer</button><button data-a="fb">Feedback</button><button data-a="view" data-v="set">Einstellungen</button></nav>
+<script src="core.js"></script><script src="app.js"></script></body></html>

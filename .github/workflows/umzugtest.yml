@@ -1,0 +1,69 @@
+name: Umzug prüfen
+
+# Installiert die verteilte 1.7, legt Aufgaben an und prüft den Umstieg auf die Direkt- und die Play-Fassung im Emulator.
+# Der echte Schlüssel liegt nicht im Repo: Alle drei Fassungen werden hier mit demselben Wegwerf-Schlüssel signiert. Veröffentlicht nichts.
+on:
+  push:
+    branches: ["claude/**"]
+    paths: ["handy/**", "tools/**", ".github/workflows/umzugtest.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: umzugtest-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  bauen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-java@v5
+        with: { distribution: temurin, java-version: '17' }
+      - run: |
+          yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "build-tools;36.0.0" > /dev/null || true
+          export TOOLS=$PWD/werkzeuge BUILD_TOOLS=$ANDROID_HOME/build-tools/36.0.0 KEYSTORE=$PWD/test.jks KS_PASS=nurzumtesten
+          keytool -genkeypair -keystore test.jks -storepass "$KS_PASS" -alias merkwerk -keyalg RSA -keysize 2048 -validity 30 -dname "CN=Test"
+          handy/werkzeuge.sh "$TOOLS"; mkdir apks
+          "$BUILD_TOOLS/apksigner" sign --ks test.jks --ks-pass env:KS_PASS --out apks/alt.apk apk/merkwerk-1.7-release.apk
+          handy/build.sh handy/projekt 1.8 101008 apks/play aab
+          java -jar "$TOOLS/apktool.jar" d -q -o direkt apk/merkwerk-1.7-release.apk
+          python3 -I tools/umzug-1.8.py direkt direkt https://play.google.com/apps/internaltest/1234567890123456789
+          handy/build.sh direkt 1.8 1008 apks/direkt
+      - uses: actions/upload-artifact@v4
+        with: { name: apks, path: apks/*.apk }
+  test:
+    needs: bauen
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        api: ['33', '34', '35', '36', '37.0']
+        weg: [direkt-play, ueber-direkt]
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/download-artifact@v4
+        with: { name: apks, path: apks }
+      - name: KVM
+        timeout-minutes: 3
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
+          pip install -q websocket-client==1.8.0
+      - uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: ${{ matrix.api }}
+          target: google_apis
+          arch: x86_64
+          profile: pixel_6
+          disk-size: 4096M
+          emulator-boot-timeout: 400
+          emulator-options: -no-window -gpu swiftshader_indirect -no-snapshot -no-metrics -noaudio -no-boot-anim -camera-back none
+          script: python3 -u tools/umzugtest/test.py ${{ matrix.weg }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: "bilder-${{ matrix.api }}-${{ matrix.weg }}", path: out }

@@ -1,0 +1,18 @@
+version: 2.12.1
+apkFileName: merkwerk-1.7-release.apk
+usesFramework:
+  ids:
+  - 1
+sdkInfo:
+  minSdkVersion: 33
+  targetSdkVersion: 37
+packageInfo:
+  forcedPackageId: 127
+versionInfo:
+  versionCode: 101008
+  versionName: 1.8
+doNotCompress:
+- arsc
+- wav
+- assets/manrope-latin-ext-wght-normal.woff2
+- assets/manrope-latin-wght-normal.woff2
