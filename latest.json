@@ -1,11 +1,11 @@
 {
  "app": "MerkWerk",
  "package": "de.hitzler.merkwerk",
- "version": "1.7",
- "versionCode": 1007,
- "url": "https://raw.githubusercontent.com/catcar727/MerkWerk/main/apk/merkwerk-1.7-release.apk",
- "size": 256232,
- "sha256": "b09ed8111f104c6d964c1723fa07ad91882523abdb5bc3c077a227e90f4766a4",
- "date": "2026-12-28",
- "notes": "Erledigte Aufgaben bleiben erledigt, auch mit Wiederholung. Das Plus öffnet ein Fenster mit Kalender, Timer, Vorwarnung und Nachhaken.\n\nVon 1.5 oder älter bitte von Hand wechseln, weil die App einen neuen Schlüssel hat: Sicherung speichern, MerkWerk deinstallieren, 1.7 installieren."
+ "version": "1.8",
+ "versionCode": 1008,
+ "url": "https://raw.githubusercontent.com/catcar727/MerkWerk/main/apk/merkwerk-1.8-release.apk",
+ "size": 252132,
+ "sha256": "b6948208dc8f9d984b869ae8f4839c09a16c1d4e77e347c4f3c96f4c25e54a46",
+ "date": "2026-12-29",
+ "notes": "MerkWerk zieht zu Google Play um. Dies ist die letzte Version über den bisherigen Weg. Nach dem Update zeigt dir MerkWerk den Link zu Google Play. Installiere dort einfach über diese App, deine Aufgaben bleiben erhalten.\n\nVon 1.5 oder älter bitte von Hand wechseln, weil die App einen neuen Schlüssel hat: Sicherung speichern, MerkWerk deinstallieren, neu installieren."
 }

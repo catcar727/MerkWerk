@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="acc">#ff191919</color>
+    <color name="apps">#ffffe08a</color>
+    <color name="bg">#ffffffff</color>
+    <color name="box">#ffefefef</color>
+    <color name="dark">#ff191919</color>
+    <color name="ink">#ff191919</color>
+    <color name="late">#ffb3341b</color>
+    <color name="line">#ffc8c8c8</color>
+    <color name="on">#ffffffff</color>
+    <color name="soft">#ff595959</color>
+    <color name="sonst">#ffbfe3ff</color>
+</resources>

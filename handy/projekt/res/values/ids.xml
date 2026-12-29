@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item type="id" name="ack" />
+    <item type="id" name="body" />
+    <item type="id" name="count" />
+    <item type="id" name="empty" />
+    <item type="id" name="head" />
+    <item type="id" name="list" />
+    <item type="id" name="meta" />
+    <item type="id" name="mic" />
+    <item type="id" name="name" />
+    <item type="id" name="plus" />
+    <item type="id" name="text" />
+    <item type="id" name="tick" />
+    <item type="id" name="ver" />
+</resources>
